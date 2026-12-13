@@ -1,8 +1,9 @@
 # ShipNow API — Pre-entrega Módulo 8 (Performance, escalabilidad y Docker)
 
-API backend de **ShipNow** desarrollada con Node.js, Express y MongoDB/Mongoose, con manejo centralizado de errores, logging en Winston, documentación en Swagger UI (`/api/docs`), carga de archivos con Multer, pruebas funcionales con Mocha/Chai/Supertest y contenedorización con Docker.
+API backend de **ShipNow** desarrollada con Node.js, Express y MongoDB/Mongoose, con paginación y control de listados, validación de variables de entorno al inicio, endpoint de salud (`/api/health`), manejo centralizado de errores, logging en Winston, documentación en Swagger UI (`/api/docs`), carga de archivos con Multer, pruebas funcionales con Mocha/Chai/Supertest y contenedorización con Docker.
 
 - **Repositorio:** `https://github.com/nocheselva/backend3_Preentrega8.git`
+- **Puerto por defecto:** `8080`
 
 ## Requisitos previos
 
@@ -28,6 +29,6 @@ Al iniciar, la aplicación valida las variables críticas mediante `src/config/e
 
 ## Cómo correr la API localmente
 
-1. Instala dependencias:
+1. Instala las dependencias:
    ```bash
    npm install
